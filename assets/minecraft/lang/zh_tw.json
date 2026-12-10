@@ -498,7 +498,7 @@
   "hplus.config.ui.skyblock_menu.description": "更改SkyBlock菜單按鈕的紋理。",
 
   "hplus.config.ui.legacy_text_color": "舊版文本顏色",
-  "hplus.config.ui.legacy_text_color.description": "將SkyBlock中的文本顏色恢復為原版顏色。"
+  "hplus.config.ui.legacy_text_color.description": "將SkyBlock中的文本顏色恢復為原版顏色。",
 
   "hplus.config.ui.player_list_ping": "切換玩家列表延遲顯示",
   "hplus.config.ui.player_list_ping.description": "移除按下 ",

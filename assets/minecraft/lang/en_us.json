@@ -1,5 +1,5 @@
 {
-  "hplus.about.version": "        0.27.2 for Minecraft 26.3 // Catharsis",
+  "hplus.about.version": "        0.28.0 for Minecraft 26.4 // Catharsis",
   "hplus.about.credit.title": "Created by: ",
   "hplus.about.credit": " ic22487",
   "hplus.about.affiliation": "             (Not affiliated with Hypixel)",
@@ -291,10 +291,10 @@
 
   "hplus.config.items.other.bedwars": "Toggle Bedwars Items",
   "hplus.config.items.other.bedwars.description": "Enable or disable item textures from Bedwars and Bedwars Dreams. (§cBroken§7)",
-  
+
   "hplus.config.items.other.murder_mystery": "Toggle Murder Mystery Weapons",
   "hplus.config.items.other.murder_mystery.description": "Enable or disable weapon textures from Murder Mystery. (§cBroken§7)",
-  
+
   "hplus.config.armor.armor": "Toggle Armor",
   "hplus.config.armor.armor.description": "Enable or disable §cALL§7 Armor textures.",
 
@@ -325,6 +325,9 @@
   "hplus.config.armor.legacy.angler": "Angler Armor",
   "hplus.config.armor.legacy.angler.description": "Gives Angler Armor its old texture back (0.22.0).",
 
+  "hplus.config.armor.legacy.golem": "Golem Helmet",
+  "hplus.config.armor.legacy.golem.description": "Gives Golem Helmet its old non-player head texture back (0.28.0).",
+
   "hplus.config.tweaks.aote_aotv": "Aspect of the End/Void Tweaks",
   "hplus.config.tweaks.aote_aotv.description": "Decides which textures are used for Aspect of the End and Aspect of the Void.",
 
@@ -345,6 +348,9 @@
 
   "hplus.config.tweaks.fairy_soul": "Fairy Soul Model",
   "hplus.config.tweaks.fairy_soul.description": "Decides whether to use a custom model for Fairy Souls.",
+
+  "hplus.config.tweaks.necromancy_soul": "Necromancy Soul Model",
+  "hplus.config.tweaks.necromancy_soul.description": "Decides whether to use a custom model for Necromancy Souls.",
 
   "hplus.config.tweaks.vanilla_garden_crops": "Vanilla Garden Crops",
   "hplus.config.tweaks.vanilla_garden_crops.description": "Changes the design of the Sunflower, Moonflower, and Wild Rose textures to align more with vanilla.",
@@ -430,6 +436,21 @@
   "hplus.config.animation.tools.wand_of_healing": "Wand of Healing Flash",
   "hplus.config.animation.tools.wand_of_healing.description": "Change whether the Wands of Healing, Mending, Restoration, Atonement, and Strength flash when used.",
 
+  "hplus.config.animation.tools.power_orbs": "Power Orb Sparkle",
+  "hplus.config.animation.tools.power_orbs.description": "Change whether Radiant, Mana Flux, Overflux, and Plasmaflux Power Orbs sparkle when deployed.",
+
+  "hplus.config.animation.tools.lesser_orb_of_healing": "Lesser Orb of Healing Sparkle",
+  "hplus.config.animation.tools.lesser_orb_of_healing.description": "Change whether Lesser Orbs of Healing sparkle when deployed.",
+
+  "hplus.config.animation.tools.flares": "Flare Spark",
+  "hplus.config.animation.tools.flares.description": "Change whether Warning, Alert, and SOS Flares spark when deployed.",
+
+  "hplus.config.animation.tools.totem_of_corruption": "Totem of Corruption Sparkle",
+  "hplus.config.animation.tools.totem_of_corruption.description": "Change whether Totems of Corruption sparkle when deployed.",
+
+  "hplus.config.animation.tools.summoning_ring": "Summoning Ring Sparkle",
+  "hplus.config.animation.tools.summoning_ring.description": "Change whether Summoning Rings animate when summoning and viewing souls.",
+
   "hplus.config.animation.tools.aotl": "Aspect of the Leech Transmission",
   "hplus.config.animation.tools.aotl.description": "Change whether Aspect of the Leech opens when casting Weird Transmission.",
 
@@ -453,6 +474,9 @@
 
   "hplus.config.animation.tools.holy_ice": "Holy Ice Flash",
   "hplus.config.animation.tools.holy_ice.description": "Change whether Holy Ice flashes when used.",
+
+  "hplus.config.animation.tools.weird_tuba": "Weird Tuba Howl",
+  "hplus.config.animation.tools.weird_tuba.description": "Change whether Weird and Weirder Tuba expands when used.",
 
   "hplus.config.animation.items.spraying": "Spraying Animations",
   "hplus.config.animation.items.spraying.description": "Change whether Sprayonator, Pest Repellent, and Spray Cans visually spray when used.",
@@ -488,13 +512,13 @@
 
   "hplus.config.ui.tooltips": "Toggle Custom Tooltip Backgrounds",
   "hplus.config.ui.tooltips.description": "Changes SkyBlock's custom tooltip backgrounds back to the vanilla one.",
-  
+
   "hplus.config.ui.tooltip_underline": "Toggle Tooltip Name Underline",
   "hplus.config.ui.tooltip_underline.description": "Adds a colored underline to the names of items.",
 
   "hplus.config.ui.menu_glass": "Toggle Menu Glass Textures",
   "hplus.config.ui.menu_glass.description": "Changes the glass in SkyBlock's menus.",
-  
+
   "hplus.config.ui.skyblock_menu": "Toggle SkyBlock Menu Button Textures",
   "hplus.config.ui.skyblock_menu.description": "Changes the texture of the SkyBlock Menu button.",
 
