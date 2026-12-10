@@ -24,6 +24,9 @@
   "hplus.config.tab.items.cosmetics": "裝飾品",
   "hplus.config.tab.items.storage": "儲存",
   "hplus.config.tab.items.other": "其他",
+  "hplus.config.tab.armor": "護甲",
+  "hplus.config.tab.armor.legacy": "舊版",
+
   "hplus.config.tab.tweaks": "調整",
   "hplus.config.tab.tweaks.legacy": "舊版",
   "hplus.config.tab.tweaks.custom_models": "自訂模型",
@@ -34,6 +37,8 @@
   "hplus.config.tab.animation.items": "物品",
   "hplus.config.tab.animation.easter_eggs": "彩蛋",
   "hplus.config.tab.ui": "界面",
+  "hplus.config.tab.ui.qol": "生活品質",
+  "hplus.config.tab.ui.cosmetic": "裝飾品",
   "hplus.config.tab.kofi": "Ko-Fi",
   "hplus.config.tab.kofi.header": "此選項卡僅影響Ko-Fi測試版本。",
   "hplus.config.tab.kofi.header2": "如果你想提前體驗更新和新功能，可以透過",
@@ -57,11 +62,16 @@
   "hplus.config.toggle.half_and_half": "各一半 ",
   "hplus.config.toggle.vanilla": "原版 ",
   "hplus.config.toggle.vanilla.no_space": "原版",
+  "hplus.config.toggle.bedrock": "基岩",
   "hplus.config.toggle.hplus": "Hypixel+ ",
   "hplus.config.toggle.50_percent": "50% ",
   "hplus.config.toggle.default": "預設",
   "hplus.config.toggle.default.no_space": "預設",
   "hplus.config.toggle.colored": "彩色",
+  "hplus.config.toggle.fill": "填充 ",
+  "hplus.config.toggle.fill.black": "黑色填充",
+  "hplus.config.toggle.fill.vanilla": "黑色填充2 ",
+  "hplus.config.toggle.fill.solid": "純色填充",
   "hplus.config.toggle.auto": "自動 ",
   "hplus.config.toggle.left": "左側 ",
   "hplus.config.toggle.right": "右側 ",
@@ -83,9 +93,6 @@
   
   "hplus.config.items.accessories": "切換飾品",
   "hplus.config.items.accessories.description": "啟用或禁用飾品紋理。",
-
-  "hplus.config.items.armor": "切換護甲",
-  "hplus.config.items.armor.description": "啟用或禁用護甲紋理。",
 
   "hplus.config.items.equipment": "切換裝備",
   "hplus.config.items.equipment.description": "啟用或禁用裝備紋理。",
@@ -288,6 +295,35 @@
   "hplus.config.items.other.murder_mystery": "切換密室殺手武器",
   "hplus.config.items.other.murder_mystery.description": "啟用或禁用密室殺手中的武器紋理。（§c損壞§7）",
 
+  "hplus.config.items.armor": "切換護甲",
+  "hplus.config.items.armor.description": "啟用或禁用§c全部§7護甲紋理。",
+
+  "hplus.config.tweaks.armor.models": "切換護甲模型",
+  "hplus.config.tweaks.armor.models.description": "啟用或禁用顯示在玩家模型上的護甲紋理。",
+
+  "hplus.config.tweaks.armor.icons": "切換護甲圖標",
+  "hplus.config.tweaks.armor.icons.description": "啟用或禁用護甲欄圖標紋理。",
+
+  "hplus.config.tweaks.armor.masks": "切換護甲面具",
+  "hplus.config.tweaks.armor.masks.description": "啟用或禁用面具護甲圖標紋理。",
+
+  "hplus.config.tweaks.armor.blocks": "切換方塊頭盔護甲",
+  "hplus.config.tweaks.armor.blocks.description": "啟用或禁用方塊頭盔護甲紋理。",
+
+  "hplus.config.armor.armor.player_heads": "切換玩家頭顱護甲",
+  "hplus.config.armor.armor.player_heads.description": "啟用或禁用玩家頭顱護甲重繪。§8（目前僅適用於Wither Armor）",
+
+  "hplus.config.armor.armor.dye": "切換護甲染色",
+  "hplus.config.armor.armor.dye.description": "啟用或禁用護甲染色功能。",
+
+  "hplus.config.armor.legacy.melon": "西瓜護甲",
+  "hplus.config.armor.legacy.melon.description": "將土豆護甲恢復為西瓜護甲（0.26.1版本）。",
+
+  "hplus.config.armor.legacy.pumpkin": "南瓜護甲",
+  "hplus.config.armor.legacy.pumpkin.description": "將Sprout Armor恢復為南瓜護甲（0.26.1版本）。",
+
+  "hplus.config.armor.legacy.angler": "Angler Armor",
+  "hplus.config.armor.legacy.angler.description": "將Angler Armor恢復為舊版紋理（0.22.0版本）。",
 
   "hplus.config.tweaks.aote_aotv": "Aspect of the End/Void調整",
   "hplus.config.tweaks.aote_aotv.description": "決定Aspect of the End/Void所使用的紋理。",
@@ -318,18 +354,6 @@
 
   "hplus.config.tweaks.dungeonbreaker": "反轉Dungeonbreaker",
   "hplus.config.tweaks.dungeonbreaker.description": "決定使用Dungeonbreaker的哪一側來破壞。",
-
-  "hplus.config.tweaks.armor.models": "切換護甲模型",
-  "hplus.config.tweaks.armor.models.description": "啟用或禁用顯示在玩家模型上的護甲紋理。",
-
-  "hplus.config.tweaks.armor.icons": "切換護甲圖標",
-  "hplus.config.tweaks.armor.icons.description": "啟用或禁用護甲欄圖標紋理。",
-
-  "hplus.config.tweaks.armor.masks": "切換護甲面具",
-  "hplus.config.tweaks.armor.masks.description": "啟用或禁用面具護甲圖標紋理。",
-
-  "hplus.config.tweaks.armor.blocks": "切換方塊頭盔護甲",
-  "hplus.config.tweaks.armor.blocks.description": "啟用或禁用方塊頭盔護甲紋理。",
 
   "hplus.config.tweaks.armor.player_heads": "切換玩家頭顱護甲",
   "hplus.config.tweaks.armor.player_heads.description": "啟用或禁用玩家頭顱護甲重制紋理。§8（目前僅支持凋零護甲）",
@@ -463,6 +487,18 @@
   "hplus.config.ui.fire_overlay": "切換火焰覆蓋層",
   "hplus.config.ui.fire_overlay.description": "修改第一人稱火焰覆蓋層的透明度。",
   "hplus.config.ui.fire_overlay.description2": "可能會與部分光影產生異常交互。",
+
+  "hplus.config.ui.tooltip_underline": "切換物品名稱下划線",
+  "hplus.config.ui.tooltip_underline.description": "為物品名稱添加彩色下划線。",
+
+  "hplus.config.ui.menu_glass": "切換菜單玻璃紋理",
+  "hplus.config.ui.menu_glass.description": "更改SkyBlock菜單中的玻璃紋理。",
+
+  "hplus.config.ui.skyblock_menu": "切換SkyBlock菜單按鈕紋理",
+  "hplus.config.ui.skyblock_menu.description": "更改SkyBlock菜單按鈕的紋理。",
+
+  "hplus.config.ui.legacy_text_color": "舊版文本顏色",
+  "hplus.config.ui.legacy_text_color.description": "將SkyBlock中的文本顏色恢復為原版顏色。"
 
   "hplus.config.ui.player_list_ping": "切換玩家列表延遲顯示",
   "hplus.config.ui.player_list_ping.description": "移除按下 ",

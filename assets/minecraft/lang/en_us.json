@@ -90,7 +90,7 @@
   "hplus.config.toggle.pets.arachnophobia.disable_all": "Disable All",
   "hplus.config.toggle.pets.arachnophobia.funny_mode": "Funny Mode",
   "hplus.config.toggle.pets.arachnophobia.funny_mode.description": "Makes them extra terrifying. Not for the faint of heart.",
-  
+
   "hplus.config.items.accessories": "Toggle Accessories",
   "hplus.config.items.accessories.description": "Enable or disable Accessory textures.",
 
@@ -360,7 +360,7 @@
 
   "hplus.config.tweaks.big.scythes": "Big Scythes",
   "hplus.config.tweaks.big.scythes.description": "Decides scythe sizes when held in hand and in the UI.",
-  
+
   "hplus.config.tweaks.big.longswords": "Big Longswords",
   "hplus.config.tweaks.big.longswords.description": "Decides longsword and katana sizes when held in hand and in the UI.",
 
@@ -497,7 +497,7 @@
   
   "hplus.config.ui.skyblock_menu": "Toggle SkyBlock Menu Button Textures",
   "hplus.config.ui.skyblock_menu.description": "Changes the texture of the SkyBlock Menu button.",
-  
+
   "hplus.config.ui.legacy_text_color": "Legacy Text Colors",
   "hplus.config.ui.legacy_text_color.description": "Changes the text within SkyBlock back to their original vanilla colors",
 
@@ -530,10 +530,10 @@
 
   "hplus.config.kofi.environments.dwarven_fog": "Toggle Dwarven Fog",
   "hplus.config.kofi.environments.dwarven_fog.description": "Enable or disable the fog effect in the Dwarven Mines and Glacite Tunnels.",
-  
+
   "hplus.config.kofi.environments.garden": "Toggle Garden Crops",
   "hplus.config.kofi.environments.garden.description": "Change how Sunflowers look while in the Garden.\nAlso causes Sunflowers to visually change to Moonflowers at night.",
-  
+
   "hplus.config.kofi.environments.torrhus_canyon": "Toggle Torrhus Canyon Environment",
-  "hplus.config.kofi.environments.torrhus_canyon.description": "Enable textures for Ruby Veilshrooms and Anthills in the Torrhus Canyon"
+  "hplus.config.kofi.environments.torrhus_canyon.description": "Enable textures for Ruby Veilshrooms and Anthills in the Torrhus Canyon."
 }
